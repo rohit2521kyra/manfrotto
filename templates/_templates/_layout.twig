@@ -180,13 +180,7 @@
     {# Main Content #}
     <main id="main-content">
         {% block content %}
-            {# Page content goes here #}
-            {# Only include the example section when an `entry` is present in the Twig context. #}
-            {% if entry is defined %}
-                {% include '_section/example.twig' %}
-            {% else %}
-                {# No `entry` available — render nothing here or include a safe fallback. #}
-            {% endif %}
+            {# Page content goes here - child templates should override this block. #}
         {% endblock %}
     </main>
     
