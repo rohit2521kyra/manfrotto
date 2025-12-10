@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: urlLink
+instructions: null
+name: Url-link
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: /manfrotto-one-carbon-with-500x-fluid-head
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

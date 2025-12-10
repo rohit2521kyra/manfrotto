@@ -1,0 +1,45 @@
+columnSuffix: null
+handle: layout
+instructions: null
+name: Layout
+searchable: false
+settings:
+  customOptions: false
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - 'Large Card (2 rows)'
+        -
+          - value
+          - large
+        -
+          - icon
+          - ''
+        -
+          - color
+          - ''
+        -
+          - default
+          - '1'
+    -
+      __assoc__:
+        -
+          - label
+          - 'Small Card (1 row)'
+        -
+          - value
+          - small
+        -
+          - icon
+          - ''
+        -
+          - color
+          - ''
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Dropdown

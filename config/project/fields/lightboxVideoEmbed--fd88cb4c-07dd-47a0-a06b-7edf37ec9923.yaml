@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: lightboxVideoEmbed
+instructions: 'YouTube embed URL for the lightbox modal'
+name: 'Lightbox Video Embed'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: 'https://www.youtube.com/embed/VIDEO_ID'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

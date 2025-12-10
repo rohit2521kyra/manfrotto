@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: b4d9c833-4964-4714-a238-2ee919f137b1 # Products
+handle: products
+maxAuthors: 1
+name: Products
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  7d77e1c5-f3bb-4461-a3d3-84ba5b036720: # Manfrato
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+type: channel

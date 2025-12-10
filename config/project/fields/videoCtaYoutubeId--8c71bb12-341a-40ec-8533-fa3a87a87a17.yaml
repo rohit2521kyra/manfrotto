@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: videoCtaYoutubeId
+instructions: 'YouTube video ID only (for loop parameter)'
+name: 'Video CTA YouTube ID'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: iiG2bv4t_RI
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

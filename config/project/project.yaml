@@ -1,0 +1,114 @@
+dateModified: 1764519245
+email:
+  fromEmail: supervikalpa@gmail.com
+  fromName: Manfrato
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  documentsFs:
+    hasUrls: true
+    name: 'Documents Filesystem'
+    settings:
+      path: '@webroot/uploads/documents'
+    type: craft\fs\Local
+    url: /uploads/documents
+  imagesFs:
+    hasUrls: true
+    name: 'Images Filesystem'
+    settings:
+      path: '@webroot/uploads/images'
+    type: craft\fs\Local
+    url: /uploads/images
+  videosFs:
+    hasUrls: true
+    name: 'Videos Filesystem'
+    settings:
+      path: '@webroot/uploads/videos'
+    type: craft\fs\Local
+    url: /uploads/videos
+meta:
+  __names__:
+    0b75fcb1-e1ac-4915-bad8-4b5255e3f10d: 'Related Products Title' # Related Products Title
+    1d1e4358-5bc3-4558-8839-3affcd686e71: 'Fluid Head Description' # Fluid Head Description
+    2cf23a25-826e-44a8-8a8b-5946263e3598: Documents # Documents
+    2e5f57e0-61b5-49c5-9b3b-9b1c29da27fc: 'Hero Video' # Hero Video
+    2f796545-fa7c-4dc3-b3e6-e70c71b8d439: 'Related Products' # Related Products
+    3b9f9021-cb2e-4d5a-bf7f-122c5c353189: 'Video CTA Title' # Video CTA Title
+    3dd4625e-5c62-4527-bf5b-d0c42311b559: 'Hero Large' # Hero Large
+    3fba67c3-6ed5-4fe2-b0ff-3130faa71307: 'Technology Label' # Technology Label
+    4bc723e8-f057-49b3-8e09-090a6a9a158f: 'Find Store Link' # Find Store Link
+    4d5a0339-1377-45b2-86c6-9c899794bf5d: 'Related Products Section' # Related Products Section
+    4e8070a7-1c66-4902-a526-3f7012be3deb: 'Find Store Background Image' # Find Store Background Image
+    5decf181-7601-4910-b34d-c2279d8fd7f3: 'Product Story Fields' # Product Story Fields
+    5df3fcc6-7556-45ac-a1a4-c641a9f436f5: 'Video CTA YouTube Embed' # Video CTA YouTube Embed
+    7b33d714-2035-4ad7-9fea-a0fa712db9ae: 'Find Store CTA Section' # Find Store CTA Section
+    7d77e1c5-f3bb-4461-a3d3-84ba5b036720: Manfrato # Manfrato
+    8a9886ae-8e4e-4c1d-b3f0-7c98076e8b10: Description # Description
+    8b676ef5-e3d3-4d23-904e-cf54d06ced55: Layout # Layout
+    8c71bb12-341a-40ec-8533-fa3a87a87a17: 'Video CTA YouTube ID' # Video CTA YouTube ID
+    9a1f0895-0eb0-4640-bdf5-d28f1aa8a79b: Thumbnail # Thumbnail
+    9e3207fa-f8af-4868-b3ac-97af2ae35a18: 'Find Store CTA Section' # Find Store CTA Section
+    33e626b7-367a-443f-9454-9defe46e404f: Image # Image
+    52ec739d-92c3-4579-abdf-360cb518fddb: 'Video CTA Title Highlight' # Video CTA Title Highlight
+    96ce9ccf-df46-4854-b67c-abc3f05eff70: Homepage # Homepage
+    295bf13d-bd4a-4a6f-b119-26779019569b: 'Highlights Title' # Highlights Title
+    669b14c0-27b9-48cf-a5cd-f8db68f479c5: Products # Products
+    816bbc26-53d6-4446-b444-7cbe6491352b: 'Technology Title' # Technology Title
+    946adb5b-b90e-455b-a553-8fb8322ed6c5: Videos # Videos
+    1041fcca-f9e4-46bd-8eee-84e0847cca32: 'Find Store Title Highlight' # Find Store Title Highlight
+    1258e799-1015-4f8e-a324-bfc89e42ce26: 'Find Store Description' # Find Store Description
+    2865de43-4e46-4950-b4e9-7834edff0dee: 'Hero Title' # Hero Title
+    3673bc59-b164-4349-8420-b6ad29ad9cdf: 'Fluid Head Title' # Fluid Head Title
+    12128dfb-9cf5-40db-be3a-866f8a410319: 'Image Position' # Image Position
+    29185cb5-4d36-461c-8b0b-ab944c9d3d34: Simple # Simple
+    a00592d5-db8d-4f4a-99f4-0d5cd0a74346: 'Product Story Fields' # Product Story Fields
+    a1c0ed01-7e31-43f8-9a86-fdd8a8ddb588: Homepage # Homepage
+    a6c67492-ef3d-4d39-850d-0384a05b8594: 'Innovation Card' # Innovation Card
+    a93ad9c9-9246-4407-a25b-80abc1d5a33b: 'Technology Image' # Technology Image
+    a931b2b2-9a1e-412b-9caf-7a53f4bf736c: 'Technology Description' # Technology Description
+    a2181b7f-7505-4a62-9bf5-c672a4d9746d: Url-link # Url-link
+    b1a39e35-11f5-44d4-8508-fa0da3615d98: 'Hero Description' # Hero Description
+    b4d9c833-4964-4714-a238-2ee919f137b1: Products # Products
+    b337dff5-1773-4d2b-b0f3-9f171e365ad6: Subtitle # Subtitle
+    b615c467-2a11-4e13-9f74-1b643df4d1c6: 'Innovations Title' # Innovations Title
+    b9977b12-90a1-4dee-9d5c-cb15049e391d: 'Video CTA Fallback Image' # Video CTA Fallback Image
+    bcc86739-a0b7-4e40-8d58-a47304061e7f: 'Related Products Section' # Related Products Section
+    bd0fa268-651a-4890-9a4b-1433d4665c92: Highlights # Highlights
+    bfa0f48b-9aa7-49ea-bd59-d6d480e5fc50: 'Innovations Description' # Innovations Description
+    bfaefdc7-1df8-4a3a-9fc0-4a2527e566cb: 'Fluid Head Section Fields' # Fluid Head Section Fields
+    c4a8163b-84be-475d-9f3c-3997b88209ff: 'Highlight Item' # Highlight Item
+    c81f693f-7440-4422-b305-1b04c46ed12e: 'Find Store Subtitle' # Find Store Subtitle
+    c492c2b7-9fb1-42d7-8fbe-1c0814d53bcc: 'Testimonial Quote' # Testimonial Quote
+    c2250dfc-a210-46fa-b94b-9ffc19732df7: 'Hero Title Highlight' # Hero Title Highlight
+    d1c76c04-fcb7-4373-8421-f09b3f83c249: Images # Images
+    d98f8fde-4477-4314-bacb-4fdb0a2b17ad: Innovations # Innovations
+    da8a2825-a032-4890-979a-b93db618f302: Title1 # Title1
+    df1e8184-9eb7-4a91-a2fa-ff5ddef1bdd3: 'Fluid Head Image' # Fluid Head Image
+    dfe54c52-5832-43f8-9b43-4a023f5558ea: 'Fluid Head Link' # Fluid Head Link
+    e248b92a-e236-4601-b75d-7616b2037e8f: 'Video CTA Description' # Video CTA Description
+    e851c434-9572-469b-abce-b946715e8a78: 'Maximum image width in pixels' # Maximum image width in pixels
+    ed9e6930-9474-41ea-adb8-a09746923359: 'Fluid Head Section Fields' # Fluid Head Section Fields
+    efbc4929-e2b5-4f53-88e6-9803fb7407ee: 'Find Store Title' # Find Store Title
+    f5a1baed-632a-4388-9eac-6b966b08b0a2: 'Testimonial Author' # Testimonial Author
+    f206ef01-56cc-4bba-80a3-c478acd0a008: 'Highlights Description' # Highlights Description
+    fa72d8e9-8dec-4d9b-9b61-163d38658592: Manfrato # Manfrato
+    fb18596f-1ef6-4a9f-a19e-385c9fbf12a1: 'Product Medium' # Product Medium
+    fd88cb4c-07dd-47a0-a06b-7edf37ec9923: 'Lightbox Video Embed' # Lightbox Video Embed
+    fee15e1b-4082-49bc-b42f-bb18bc6cb965: 'Hero Subtitle' # Hero Subtitle
+plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0.0
+system:
+  edition: solo
+  live: true
+  name: Manfrato
+  schemaVersion: 5.8.0.3
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

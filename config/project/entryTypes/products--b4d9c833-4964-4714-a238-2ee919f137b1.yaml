@@ -1,0 +1,74 @@
+color: null
+description: null
+fieldLayouts:
+  fd391381-9292-4cad-ac2a-eebdca451b4a:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T15:30:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: da8a2825-a032-4890-979a-b93db618f302 # Title1
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: de599a73-187b-4381-91a0-cfb2aea36d40
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T15:30:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 33e626b7-367a-443f-9454-9defe46e404f # Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 058740b2-ccdf-4485-951b-b79fce8f6ec9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T15:30:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: a2181b7f-7505-4a62-9bf5-c672a4d9746d # Url-link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0ecad833-7436-47a2-a46c-9b8eca4da88f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: c85bebd1-3ba4-47d3-a221-15c503cc63fd
+        userCondition: null
+handle: products
+hasTitleField: false
+icon: null
+name: Products
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

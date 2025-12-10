@@ -1,0 +1,559 @@
+color: null
+description: null
+fieldLayouts:
+  648a96ba-4318-4a04-aa66-834f9650b000:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2e5f57e0-61b5-49c5-9b3b-9b1c29da27fc # Hero Video
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 85f6b65c-e6fe-4ff2-bd1a-a6b768a42e75
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: fee15e1b-4082-49bc-b42f-bb18bc6cb965 # Hero Subtitle
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fdf3ed4c-e2c6-4001-84ae-080e0c622829
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2865de43-4e46-4950-b4e9-7834edff0dee # Hero Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d8e59b4b-2562-476c-8964-d486e253cb17
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: c2250dfc-a210-46fa-b94b-9ffc19732df7 # Hero Title Highlight
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 204159ae-442c-4b1f-8524-c8188c77c2fb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: b1a39e35-11f5-44d4-8508-fa0da3615d98 # Hero Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5f92253-0f89-4043-b4b5-1e562dbb1454
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Hero Section'
+        uid: 58d689d3-a6d0-4c5e-abfc-f35684677d86
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: a93ad9c9-9246-4407-a25b-80abc1d5a33b # Technology Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d26cceb-cc5b-42dc-a1c1-d1759c492075
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 3fba67c3-6ed5-4fe2-b0ff-3130faa71307 # Technology Label
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 86182c35-f6d4-44f2-a773-4a0a0cfa5860
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 816bbc26-53d6-4446-b444-7cbe6491352b # Technology Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bdb8884e-1569-4ac5-a251-986fd0ebda5d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: a931b2b2-9a1e-412b-9caf-7a53f4bf736c # Technology Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5fe5ede2-323a-4cf8-a246-99cc63b99598
+            userCondition: null
+            warning: null
+            width: 100
+        name: Technology
+        uid: 280514b6-3905-415e-b104-1f57b8be6d7d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 295bf13d-bd4a-4a6f-b119-26779019569b # Highlights Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 66f4aead-ed47-48f3-9519-e2192e580cbd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: f206ef01-56cc-4bba-80a3-c478acd0a008 # Highlights Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a0a9a601-c182-42d1-93fb-9b7f83bd9d92
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bd0fa268-651a-4890-9a4b-1433d4665c92 # Highlights
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b39f2263-81da-4a49-9912-953d109704f6
+            userCondition: null
+            warning: null
+            width: 100
+        name: Highlights
+        uid: e680eff9-1527-4241-802b-adac9f9c580d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: c492c2b7-9fb1-42d7-8fbe-1c0814d53bcc # Testimonial Quote
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a126e339-dc57-4d25-b1a4-ae6a10cc8686
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: f5a1baed-632a-4388-9eac-6b966b08b0a2 # Testimonial Author
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ba3f483c-eb72-4b08-b054-ffbba5a7a1a5
+            userCondition: null
+            warning: null
+            width: 100
+        name: Testimonial
+        uid: 0e6d9735-def9-4c05-b218-59b5f9e9ead5
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: b9977b12-90a1-4dee-9d5c-cb15049e391d # Video CTA Fallback Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 386f4f5c-0fd4-45d3-97bb-06f2e6af4a75
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5df3fcc6-7556-45ac-a1a4-c641a9f436f5 # Video CTA YouTube Embed
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 47ec359d-45f4-4780-8d3a-14623d2c4cfe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 8c71bb12-341a-40ec-8533-fa3a87a87a17 # Video CTA YouTube ID
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a6e324a6-300b-4f9b-afcf-5e40c4f42113
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 3b9f9021-cb2e-4d5a-bf7f-122c5c353189 # Video CTA Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 96429686-aa65-4035-9920-0faea3e90ec8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 52ec739d-92c3-4579-abdf-360cb518fddb # Video CTA Title Highlight
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 18e65046-2d69-43aa-88dd-aab8e0b73bce
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e248b92a-e236-4601-b75d-7616b2037e8f # Video CTA Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ca008bdb-7bbd-4737-a5c7-c250d9e4a7d4
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Video CTA'
+        uid: 06dd523d-4688-48f3-ba99-9434630f2b4d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: b615c467-2a11-4e13-9f74-1b643df4d1c6 # Innovations Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2c586c0c-e56a-4079-ba42-9f4d2831ca3e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bfa0f48b-9aa7-49ea-bd59-d6d480e5fc50 # Innovations Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae3131e9-ce77-407f-a427-5d552a8508e8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d98f8fde-4477-4314-bacb-4fdb0a2b17ad # Innovations
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 57830ca9-cff7-456f-a87d-91f5066af550
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Core Innovations'
+        uid: d170c8b3-317a-4dac-a2cd-9700998e83f0
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: a00592d5-db8d-4f4a-99f4-0d5cd0a74346 # Product Story Fields
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5360c8aa-9f19-4b77-856a-efb73df956cc
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Product Story'
+        uid: e96672e3-5e13-44b7-a0b8-361687d35a5f
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: ed9e6930-9474-41ea-adb8-a09746923359 # Fluid Head Section Fields
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a95956ff-2bce-4cb8-9d9e-100e33d717e1
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Fluid Head'
+        uid: 58a9c2fa-4d50-4b96-b6b0-0f9b93153138
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 7b33d714-2035-4ad7-9fea-a0fa712db9ae # Find Store CTA Section
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4b96179a-3b79-4e61-a180-9dbd717afd03
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Find Store CTA'
+        uid: 0beb2e31-baea-4da6-bdd5-ee94f570d1a3
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bcc86739-a0b7-4e40-8d58-a47304061e7f # Related Products Section
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e174b4fa-7f23-4bbc-a400-09be34d3f72a
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Related Products'
+        uid: b815329a-245a-4e9b-9299-780b765dda07
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T09:13:59+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: fd88cb4c-07dd-47a0-a06b-7edf37ec9923 # Lightbox Video Embed
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 02f226e7-5b07-4e5f-b999-66a81f1b4c7f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Lightbox
+        uid: fedbfcbb-1f77-44a3-b1f3-ba3ddad02f4c
+        userCondition: null
+handle: homepage
+hasTitleField: false
+icon: null
+name: Homepage
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

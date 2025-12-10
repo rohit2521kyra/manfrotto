@@ -1,0 +1,57 @@
+color: null
+description: null
+fieldLayouts:
+  d3d17c60-db6c-477c-9cb1-e4bd3d725f3e:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T08:59:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 0b75fcb1-e1ac-4915-bad8-4b5255e3f10d # Related Products Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ee29a346-2d2c-4ee8-bc9f-8341181d7d29
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T08:59:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2f796545-fa7c-4dc3-b3e6-e70c71b8d439 # Related Products
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8481e767-deab-4b55-9402-7d7fc43c7ca5
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3c8c0b9d-baa2-49c5-9134-1042bd92cdf1
+        userCondition: null
+handle: relatedProductsSection
+hasTitleField: false
+icon: null
+name: 'Related Products Section'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

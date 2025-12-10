@@ -1,0 +1,29 @@
+columnSuffix: null
+handle: fluidHeadSectionFields
+instructions: null
+name: 'Fluid Head Section Fields'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - bfaefdc7-1df8-4a3a-9fc0-4a2527e566cb # Fluid Head Section Fields
+        -
+          - group
+          - General
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: 50
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: cards
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

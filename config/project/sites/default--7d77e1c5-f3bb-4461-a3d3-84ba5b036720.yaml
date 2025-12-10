@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en
+name: Manfrato
+primary: true
+siteGroup: fa72d8e9-8dec-4d9b-9b61-163d38658592 # Manfrato
+sortOrder: 1

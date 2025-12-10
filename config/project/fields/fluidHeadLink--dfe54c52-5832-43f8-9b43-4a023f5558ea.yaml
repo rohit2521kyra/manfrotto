@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: fluidHeadLink
+instructions: 'URL to the fluid head product page'
+name: 'Fluid Head Link'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: /500x-fluid-head
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

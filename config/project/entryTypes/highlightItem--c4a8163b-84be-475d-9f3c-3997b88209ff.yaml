@@ -1,0 +1,74 @@
+color: null
+description: null
+fieldLayouts:
+  00a63a56-bd2b-474d-b74c-5264b32e3343:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T07:58:14+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 33e626b7-367a-443f-9454-9defe46e404f # Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d2989398-92b0-44cc-96d8-f0cd3d7e7daa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T07:58:14+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: da8a2825-a032-4890-979a-b93db618f302 # Title1
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: df3a708d-52c5-4971-8138-b326ff5f84f5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T07:58:14+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 8a9886ae-8e4e-4c1d-b3f0-7c98076e8b10 # Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 741a317f-c6c6-46a1-a8ff-d16c96e0c45a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9dd0f464-5db7-4957-9dc0-2e643d6ca112
+        userCondition: null
+handle: highlightItem
+hasTitleField: false
+icon: null
+name: 'Highlight Item'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: heroTitleHighlight
+instructions: 'Main headline second part (will be displayed in red)'
+name: 'Hero Title Highlight'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: 100
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: 'Endless Possibilities.'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

@@ -1,0 +1,762 @@
+{# 
+  Manfrotto ONE Product Landing Page Template
+  Corrected field handles and structure
+#}
+
+{% extends "_templates/_layout.twig" %}
+
+{% block content %}
+
+{# Hero Section with Video Background #}
+<section class="relative h-screen w-full overflow-hidden pt-20 flex" id="hero-section">
+  {# Video Background #}
+  <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+    {% if entry.heroVideo|length %}
+      <video 
+        autoplay 
+        muted 
+        loop 
+        playsinline 
+        class="w-full h-full object-cover"
+      >
+        <source src="{{ entry.heroVideo.one().url }}" type="video/mp4">
+      </video>
+    {% endif %}
+  </div>
+
+  {# Overlay #}
+  <div class="absolute top-0 left-0 w-full h-full z-10 bg-black opacity-60"></div>
+  
+  {# Content #}
+  <div class="container mx-auto px-4 flex justify-center">
+    <div class="relative z-20 flex flex-col justify-center h-full items-center text-center max-w-[840px]">
+      {% if entry.heroSubtitle %}
+        <p class="text-white text-2xl font-medium opacity-80 mb-4">
+          {{ entry.heroSubtitle }}
+        </p>
+      {% endif %}
+      
+      <h1 class="text-white text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
+        {{ entry.heroTitle }}
+        {% if entry.heroTitleHighlight %}
+          <span class="text-red-600">{{ entry.heroTitleHighlight }}</span>
+        {% endif %}
+      </h1>
+
+      {% if entry.heroDescription %}
+        <div class="text-white text-lg md:text-xl mb-10 max-w-2xl">
+          {{ entry.heroDescription }}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{# Technology Introduction Section #}
+<section class="relative overflow-hidden bg-gradient-to-b from-gray-900 to-black">
+  <div class="relative z-20 container mx-auto px-4 py-16 md:py-24 text-white">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 items-center">
+      {# Image #}
+      <div class="w-full rounded-2xl overflow-hidden">
+        {% if entry.technologyImage|length %}
+          <img 
+            src="{{ entry.technologyImage.one().url }}" 
+            alt="{{ entry.technologyImage.one().title }}"
+            class="w-full h-auto object-cover rounded-2xl"
+            loading="lazy"
+          >
+        {% endif %}
+      </div>
+      
+      {# Content #}
+      <div>
+        {% if entry.technologyLabel %}
+          <p class="text-sm font-light mb-2 uppercase tracking-wider">
+            {{ entry.technologyLabel }}
+          </p>
+        {% endif %}
+        
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          {{ entry.technologyTitle }}
+        </h2>
+        
+        <div class="mb-6">
+          <hr class="border-red-600 border-t-2 w-32">
+        </div>
+        
+        {% if entry.technologyDescription %}
+          <div class="text-base md:text-lg mb-8 space-y-4">
+            {{ entry.technologyDescription }}
+          </div>
+        {% endif %}
+        
+        <a href="#related-products" class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-8 py-3 rounded-lg transition duration-300">
+          Discover More
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Highlights Section with Slider #}
+<section class="relative overflow-hidden bg-gradient-to-b from-black to-gray-900 py-20 md:py-32">
+  <div class="container mx-auto px-4 text-white">
+    {% if entry.highlightsTitle %}
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+        {{ entry.highlightsTitle }}
+      </h2>
+    {% endif %}
+    
+    {% if entry.highlightsDescription %}
+      <p class="text-center text-lg mb-12 max-w-3xl mx-auto">
+        {{ entry.highlightsDescription }}
+      </p>
+    {% endif %}
+
+    {# Highlights Slider #}
+    {% if entry.highlights|length %}
+      <div class="swiper highlights-swiper overflow-visible pb-8" x-data="highlightsSlider">
+        <div class="swiper-wrapper">
+          {% for block in entry.highlights.all() %}
+            <div class="swiper-slide">
+              <div class="bg-gray-800 rounded-2xl overflow-hidden h-full flex flex-col">
+                {% if block.image|length %}
+                  <div class="w-full max-w-md mx-auto mb-8 p-8">
+                    <img 
+                      src="{{ block.image.one().url }}" 
+                      alt="{{ block.image.one().title }}"
+                      class="w-full h-auto object-cover rounded-2xl"
+                      loading="lazy"
+                    >
+                  </div>
+                {% endif %}
+                
+                <div class="px-8 pb-8">
+                  {% if block.title1 %}
+                    <h3 class="text-2xl font-bold mb-4">{{ block.title1 }}</h3>
+                  {% endif %}
+                  {% if block.description %}
+                    <div class="text-base">{{ block.description }}</div>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        
+        {# Navigation #}
+        <button class="swiper-button-prev absolute left-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-gray-100 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+        
+        <button class="swiper-button-next absolute right-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-gray-100 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+        
+        {# Pagination #}
+        <div class="swiper-pagination flex justify-center mt-8"></div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{# Testimonial Quote #}
+{% if entry.testimonialQuote %}
+  <section class="relative overflow-hidden bg-gradient-to-b from-gray-900 to-black py-12 md:py-20">
+    <div class="container mx-auto px-4">
+      <div class="max-w-5xl mx-auto text-white">
+        <div class="flex items-start gap-4">
+          <span class="text-4xl md:text-6xl font-bold leading-none">"</span>
+          
+          <div class="flex-1">
+            <blockquote class="text-2xl md:text-4xl font-bold mb-4 leading-tight">
+              {{ entry.testimonialQuote }}
+            </blockquote>
+            
+            {% if entry.testimonialAuthor %}
+              <cite class="text-sm font-normal not-italic uppercase tracking-wider">
+                {{ entry.testimonialAuthor }}
+              </cite>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{# Video CTA Section #}
+<section class="relative h-screen w-full overflow-hidden pt-20 flex">
+  {# Background #}
+  <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+    {# Mobile fallback image #}
+    {% if entry.videoCtaFallbackImage|length %}
+      <div 
+        class="md:hidden absolute top-0 left-0 w-full h-full bg-cover bg-center"
+        style="background-image: url('{{ entry.videoCtaFallbackImage.one().url }}');"
+      ></div>
+    {% endif %}
+    
+    {# Desktop YouTube embed #}
+    {% if entry.videoCtaYoutubeEmbed %}
+      <div class="hidden md:block absolute inset-0 w-full h-full overflow-hidden">
+        <iframe 
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-screen h-screen min-w-[177.78vh] min-h-[56.25vw]"
+          src="{{ entry.videoCtaYoutubeEmbed }}{% if entry.videoCtaYoutubeId %}?autoplay=1&mute=1&loop=1&playlist={{ entry.videoCtaYoutubeId }}&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1{% endif %}"
+          frameborder="0"
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    {% endif %}
+  </div>
+
+  {# Overlay #}
+  <div class="absolute top-0 left-0 w-full h-full z-10 bg-black opacity-60"></div>
+  
+  {# Content #}
+  <div class="container mx-auto px-4 flex justify-center">
+    <div class="relative z-20 flex flex-col justify-center h-full items-center text-center max-w-[840px]">
+      <h2 class="text-white text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+        {{ entry.videoCtaTitle }}
+        {% if entry.videoCtaTitleHighlight %}
+          <span class="text-red-600">{{ entry.videoCtaTitleHighlight }}</span>
+        {% endif %}
+      </h2>
+
+      {% if entry.videoCtaDescription %}
+        <div class="text-white text-lg md:text-xl mb-10 max-w-2xl">
+          {{ entry.videoCtaDescription }}
+        </div>
+      {% endif %}
+      
+      <a 
+        href="#lightbox=trailer" 
+        class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-8 py-3 rounded-lg transition duration-300"
+        @click.prevent="$dispatch('open-video-lightbox')"
+      >
+        See the story behind ONE
+      </a>
+    </div>
+  </div>
+</section>
+
+{# Core Innovations Section - Proper Masonry Grid #}
+{% if entry.innovations|length %}
+  <section class="relative overflow-hidden bg-gradient-to-b from-gray-900 to-black py-24">
+    <div class="container mx-auto px-4 md:px-12 text-white">
+      {% if entry.innovationsTitle %}
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+          {{ entry.innovationsTitle }}
+        </h2>
+      {% endif %}
+      
+      {% if entry.innovationsDescription %}
+        <p class="text-center text-lg mb-12 max-w-3xl mx-auto">
+          {{ entry.innovationsDescription }}
+        </p>
+      {% endif %}
+
+      {# Proper Masonry Grid #}
+      <div class="masonry-grid" x-data="masonryGrid">
+        {% for block in entry.innovations.all() %}
+          <div 
+            class="masonry-item {{ block.layout == 'large' ? 'masonry-item--large' : 'masonry-item--small' }} bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl shadow-lg overflow-hidden p-6 md:p-8"
+            data-index="{{ loop.index0 }}"
+          >
+            <div class="h-full flex flex-col {{ block.imagePosition == 'bottom' ? 'flex-col-reverse' : 'flex-col' }}">
+              
+              {# Image #}
+              {% if block.image|length %}
+                <div class="flex-shrink-0 mb-4 {{ block.imagePosition == 'bottom' ? 'mt-4' : '' }}">
+                  <img 
+                    src="{{ block.image.one().url }}" 
+                    alt="{{ block.image.one().title }}"
+                    class="w-full h-auto object-contain rounded-lg mx-auto" 
+                    loading="lazy"
+                    style="max-width: {{ block.imageMaxWidth ?? 300 }}px;"
+                    data-src="{{ block.image.one().url }}"
+                  >
+                </div>
+              {% endif %}
+              
+              {# Content #}
+              <div class="flex-1">
+                {% if block.subtitle %}
+                  <div class="text-sm font-semibold mb-2 opacity-80">
+                    {{ block.subtitle }}
+                  </div>
+                {% endif %}
+                
+                {% if block.title1 %}
+                  <h3 class="text-2xl font-bold mb-3 uppercase">
+                    {{ block.title1 }}
+                  </h3>
+                {% endif %}
+                
+                {% if block.description %}
+                  <div class="opacity-80 space-y-3">
+                    {{ block.description }}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}
+{# Core Innovations Section - Fixed with Pinterest Style Grid #}
+{% if entry.innovations|length %}
+  <section class="relative overflow-hidden bg-gradient-to-b from-gray-900 to-black py-24">
+    <div class="container mx-auto px-4 md:px-12 text-white">
+      {% if entry.innovationsTitle %}
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+          {{ entry.innovationsTitle }}
+        </h2>
+      {% endif %}
+      
+      {% if entry.innovationsDescription %}
+        <p class="text-center text-lg mb-12 max-w-3xl mx-auto">
+          {{ entry.innovationsDescription }}
+        </p>
+      {% endif %}
+
+      {# Pinterest Style Masonry Grid #}
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-4 lg:gap-7 space-y-4 lg:space-y-7">
+        {% for block in entry.innovations.all() %}
+          {% set layoutClass = block.layout == 'large' ? 'sm:col-span-2 lg:col-span-3' : '' %}
+          {% set imagePositionClass = block.imagePosition == 'right' ? 'flex-col-reverse' : 'flex-col' %}
+          
+          <div class="break-inside-avoid rounded-xl shadow-lg overflow-hidden bg-gradient-to-br from-gray-800 to-gray-900 {{ layoutClass }} {{ imagePositionClass }} flex">
+            {# Content #}
+            <div class="p-6 md:p-8 flex-1">
+              {% if block.subtitle %}
+                <div class="text-sm font-semibold mb-2 opacity-80">
+                  {{ block.subtitle }}
+                </div>
+              {% endif %}
+              
+              {% if block.title1 %}
+                <h3 class="text-2xl font-bold mb-3 uppercase">
+                  {{ block.title1 }}
+                </h3>
+              {% endif %}
+              
+              {% if block.description %}
+                <div class="opacity-80 space-y-3">
+                  {{ block.description }}
+                </div>
+              {% endif %}
+            </div>
+            
+            {# Image #}
+            {% if block.image|length %}
+              <div class="flex-shrink-0 flex justify-center items-center p-6 md:p-8 {{ block.layout == 'large' ? 'w-full' : 'w-full' }}">
+                <img 
+                  src="{{ block.image.one().url }}" 
+                  alt="{{ block.image.one().title }}"
+                  class="object-contain rounded-lg w-full max-w-[300px] mx-auto" 
+                  loading="lazy"
+                  style="max-width: {{ block.imageMaxWidth ?? 300 }}px;"
+                >
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{# Product Story Sections #}
+{% if entry.productStoryFields|length %}
+  <section class="relative overflow-hidden py-24">
+    <div class="container mx-auto px-4">
+      {% for block in entry.productStoryFields.all() %}
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 items-center {{ loop.index > 1 ? 'mt-16' : '' }}">
+          
+          {# Image - Left on odd, Right on even #}
+          <div class="w-full rounded-2xl overflow-hidden {{ loop.index is odd ? 'order-first' : 'order-first lg:order-last' }}">
+            {% if block.image|length %}
+              <img 
+                src="{{ block.image.one().url }}" 
+                alt="{{ block.image.one().title }}"
+                class="w-full h-auto object-cover rounded-2xl"
+                loading="lazy"
+              >
+            {% endif %}
+          </div>
+          
+          {# Content - Right on odd, Left on even #}
+          <div class="{{ loop.index is odd ? 'order-last' : 'order-last lg:order-first' }}">
+            {% if block.title1 %}
+              <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                {{ block.title1 }}
+              </h2>
+            {% endif %}
+            
+            <div class="mb-6">
+              <hr class="border-red-600 border-t-2 w-32">
+            </div>
+            
+            {% if block.description %}
+              <div class="text-base md:text-lg space-y-4">
+                {{ block.description }}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
+
+{# Fluid Head Section #}
+{% if entry.fluidHeadSectionFields|length %}
+  {% for block in entry.fluidHeadSectionFields.all() %}
+    <section class="relative overflow-hidden bg-black py-24">
+      <div class="container mx-auto px-4 text-white">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 items-center">
+          <div class="w-full rounded-2xl overflow-hidden">
+            {% if block.fluidHeadImage|length %}
+              <img 
+                src="{{ block.fluidHeadImage.one().url }}" 
+                alt="{{ block.fluidHeadImage.one().title }}"
+                class="w-full h-auto object-cover rounded-2xl"
+                loading="lazy"
+              >
+            {% endif %}
+          </div>
+          
+          <div>
+            {% if block.fluidHeadTitle %}
+              <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                {{ block.fluidHeadTitle }}
+              </h2>
+            {% endif %}
+            
+            <div class="mb-6">
+              <hr class="border-red-600 border-t-2 w-32">
+            </div>
+            
+            {% if block.fluidHeadDescription %}
+              <div class="text-base md:text-lg mb-8">
+                {{ block.fluidHeadDescription }}
+              </div>
+            {% endif %}
+            
+            {% if block.fluidHeadLink %}
+              <a 
+                href="{{ block.fluidHeadLink }}" 
+                class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-8 py-3 rounded-lg transition duration-300"
+              >
+                Discover More
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </section>
+  {% endfor %}
+{% endif %}
+
+{# Find Store CTA Section #}
+{% if entry.findStoreCtaSection|length %}
+  {% for block in entry.findStoreCtaSection.all() %}
+    <section class="relative h-screen w-full overflow-hidden pt-20 flex">
+      {% if block.findStoreBgImage|length %}
+        <div 
+          class="absolute top-0 left-0 w-full h-full bg-cover bg-center"
+          style="background-image: url('{{ block.findStoreBgImage.one().url }}');"
+        ></div>
+      {% endif %}
+
+      <div class="absolute top-0 left-0 w-full h-full z-10 bg-black opacity-50"></div>
+      
+      <div class="container mx-auto px-4 flex justify-center">
+        <div class="relative z-20 flex flex-col justify-center h-full items-center text-center max-w-[840px]">
+          {% if block.findStoreSubtitle %}
+            <p class="text-white text-2xl font-medium opacity-80 mb-4">
+              {{ block.findStoreSubtitle }}
+            </p>
+          {% endif %}
+          
+          <h2 class="text-white text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            {{ block.findStoreTitle }}
+            {% if block.findStoreTitleHighlight %}
+              <span class="text-red-600">{{ block.findStoreTitleHighlight }}</span>
+            {% endif %}
+          </h2>
+
+          {% if block.findStoreDescription %}
+            <div class="text-white text-lg md:text-xl mb-10 max-w-2xl">
+              {{ block.findStoreDescription }}
+            </div>
+          {% endif %}
+          
+          <a 
+            href="{{ block.findStoreLink ?? '/find-a-store' }}" 
+            class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-8 py-3 rounded-lg transition duration-300"
+          >
+            Find a Store
+          </a>
+        </div>
+      </div>
+    </section>
+  {% endfor %}
+{% endif %}
+
+{# Related Products Section #}
+{% if entry.relatedProductsSection|length %}
+  {% for block in entry.relatedProductsSection.all() %}
+    <section class="relative overflow-hidden bg-gray-100 py-24" id="related-products">
+      <div class="container mx-auto px-4">
+        {% if block.relatedProductsTitle %}
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+            {{ block.relatedProductsTitle }}
+          </h2>
+        {% endif %}
+        
+        {# Products Slider #}
+        {% if block.relatedProducts|length %}
+          <div class="swiper products-swiper overflow-visible pb-8" x-data="productsSlider">
+            <div class="swiper-wrapper">
+              {% for product in block.relatedProducts.all() %}
+                <div class="swiper-slide">
+                  <a href="{{ product.url ?? '#' }}" class="block group">
+                    <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition duration-300 h-full flex flex-col justify-between">
+                      {# Check for common image field handles - adjust based on your actual field structure #}
+                      {% set productImage = null %}
+                      
+                      {# Try different common image field names #}
+                      {% if product.image|length %}
+                        {% set productImage = product.image.one() %}
+                      {% elseif product.productImage|length %}
+                        {% set productImage = product.productImage.one() %}
+                      {% elseif product.thumbnail|length %}
+                        {% set productImage = product.thumbnail.one() %}
+                      {% elseif product.featuredImage|length %}
+                        {% set productImage = product.featuredImage.one() %}
+                      {% elseif product.mainImage|length %}
+                        {% set productImage = product.mainImage.one() %}
+                      {% endif %}
+                      
+                      {% if productImage %}
+                        <img 
+                          src="{{ productImage.url }}" 
+                          alt="{{ product.title }}"
+                          class="w-full h-[250px] object-contain mb-4 group-hover:scale-105 transition-transform"
+                          loading="lazy"
+                        >
+                      {% else %}
+                        {# Fallback if no image found #}
+                        <div class="w-full h-[250px] bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+                          <span class="text-gray-500">No Image</span>
+                        </div>
+                      {% endif %}
+                      
+                      <div class="flex flex-col md:flex-row items-end md:items-center justify-between gap-4">
+                        <h4 class="text-base font-medium text-gray-900 max-w-[180px]">
+                          {{ product.title }}
+                        </h4>
+                        
+                        <div class="text-gray-600 group-hover:text-black transition">
+                          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              {% endfor %}
+            </div>
+            
+            {# Navigation #}
+            <div class="flex items-center justify-center space-x-4 mt-10">
+              <button class="swiper-button-prev w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-200 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+              
+              <div class="swiper-pagination"></div>
+              
+              <button class="swiper-button-next w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-200 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        {% endif %}
+      </div>
+    </section>
+  {% endfor %}
+{% endif %}
+{# Video Lightbox #}
+<div 
+  x-data="{ showLightbox: false }"
+  @open-video-lightbox.window="showLightbox = true"
+  @keydown.escape.window="showLightbox = false"
+  x-show="showLightbox"
+  x-transition:enter="transition ease-out duration-300"
+  x-transition:enter-start="opacity-0"
+  x-transition:enter-end="opacity-100"
+  x-transition:leave="transition ease-in duration-200"
+  x-transition:leave-start="opacity-100"
+  x-transition:leave-end="opacity-0"
+  class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-75"
+  @click.self="showLightbox = false"
+  style="display: none;"
+>
+  <div class="relative w-[90%] max-w-7xl mx-4">
+    <button 
+      @click="showLightbox = false"
+      class="absolute -top-10 right-0 text-white hover:text-gray-300 text-4xl font-light"
+    >
+      ×
+    </button>
+    
+    <div class="aspect-video w-full">
+      {% if entry.lightboxVideoEmbed %}
+        <iframe 
+          src="{{ entry.lightboxVideoEmbed }}"
+          title="Video"
+          class="w-full h-full"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{# Alpine.js Components #}
+{% block scripts %}
+<script>
+document.addEventListener('alpine:init', () => {
+  // Highlights Slider
+  Alpine.data('highlightsSlider', () => ({
+    init() {
+      new Swiper(this.$el, {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          640: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 },
+        }
+      });
+    }
+  }));
+
+  // Products Slider
+  Alpine.data('productsSlider', () => ({
+    init() {
+      new Swiper(this.$el, {
+        slidesPerView: 1.5,
+        spaceBetween: 20,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          768: { slidesPerView: 4 },
+        }
+      });
+    }
+  }));
+});
+</script>
+<script>
+document.addEventListener('alpine:init', () => {
+  Alpine.data('masonryGrid', () => ({
+    init() {
+      // Wait for images to load before arranging
+      setTimeout(() => this.arrangeMasonry(), 100);
+      window.addEventListener('resize', () => this.arrangeMasonry());
+      
+      // Arrange when all images are loaded
+      const images = this.$el.querySelectorAll('img');
+      let loadedCount = 0;
+      
+      images.forEach(img => {
+        if (img.complete) {
+          loadedCount++;
+        } else {
+          img.addEventListener('load', () => {
+            loadedCount++;
+            if (loadedCount === images.length) {
+              this.arrangeMasonry();
+            }
+          });
+        }
+      });
+    },
+    
+    arrangeMasonry() {
+      const container = this.$el;
+      const items = container.querySelectorAll('.masonry-item');
+      const containerWidth = container.offsetWidth;
+      const columns = window.innerWidth < 768 ? 2 : 
+                     window.innerWidth < 1024 ? 3 : 4;
+      const gap = 24; // pixels
+      
+      // Calculate column width
+      const colWidth = (containerWidth - (gap * (columns - 1))) / columns;
+      
+      // Reset positions
+      items.forEach(item => {
+        item.style.position = 'static';
+        item.style.transform = 'translateY(0)';
+      });
+      
+      // Create column array to track heights
+      const colHeights = new Array(columns).fill(0);
+      
+      // Position each item
+      items.forEach(item => {
+        // Find shortest column
+        const minHeight = Math.min(...colHeights);
+        const colIndex = colHeights.indexOf(minHeight);
+        
+        // Set position
+        item.style.position = 'absolute';
+        item.style.left = `${colIndex * (colWidth + gap)}px`;
+        item.style.top = `${colHeights[colIndex]}px`;
+        item.style.width = `${colWidth}px`;
+        
+        // Update column height
+        colHeights[colIndex] += item.offsetHeight + gap;
+      });
+      
+      // Set container height
+      container.style.height = `${Math.max(...colHeights)}px`;
+      container.style.position = 'relative';
+    }
+  }));
+});
+</script>
+{% endblock %}

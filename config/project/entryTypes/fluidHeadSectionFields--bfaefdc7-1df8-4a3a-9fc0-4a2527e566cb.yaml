@@ -1,0 +1,91 @@
+color: null
+description: null
+fieldLayouts:
+  72125f40-d0ce-444b-b9f7-da2197179deb:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-11-30T08:43:35+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: df1e8184-9eb7-4a91-a2fa-ff5ddef1bdd3 # Fluid Head Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 24443eb4-7f61-4a52-bde3-d6e3ca21f927
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T08:43:35+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 3673bc59-b164-4349-8420-b6ad29ad9cdf # Fluid Head Title
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cc2cf81d-ac18-4a5e-8dfa-b9e3455a04f8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T08:43:35+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 1d1e4358-5bc3-4558-8839-3affcd686e71 # Fluid Head Description
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 22f099e8-44d1-424b-8ce7-8eedc475f7ce
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-11-30T08:43:35+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: dfe54c52-5832-43f8-9b43-4a023f5558ea # Fluid Head Link
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3c263886-22b1-4c03-a440-0be454e9d96a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: b6a7b899-b42e-4a65-b00d-9ffc88bf53b8
+        userCondition: null
+handle: fluidHeadSectionFields
+hasTitleField: false
+icon: null
+name: 'Fluid Head Section Fields'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

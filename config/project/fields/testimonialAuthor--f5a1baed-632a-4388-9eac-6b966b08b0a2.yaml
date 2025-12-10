@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: testimonialAuthor
+instructions: 'Author name (will be displayed in uppercase)'
+name: 'Testimonial Author'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: 'ALEX BOULTON'
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
